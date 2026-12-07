@@ -40,19 +40,13 @@ Built-in displays and most Apple displays do not expose volume over DDC, so they
 
 ## Install
 
-A prebuilt Apple Silicon build is available at [dist/VolumeControl-1.0.0.zip](dist/VolumeControl-1.0.0.zip).
+Download the prebuilt Apple Silicon disk image: [dist/VolumeControl-1.0.0.dmg](dist/VolumeControl-1.0.0.dmg).
 
-Or build from source:
+1. Open the DMG.
+2. Drag **VolumeControl** into **Applications**.
+3. Launch it. The speaker icon appears in the menu bar.
 
-1. Run:
-
-   ```sh
-   ./build-app.sh
-   ```
-
-2. Move `dist/VolumeControl.app` to `/Applications`.
-
-3. Open it. The speaker icon appears in the menu bar.
+To build it yourself instead, see [Build from source](#build-from-source).
 
 If macOS blocks the ad-hoc signed build, right-click the app and choose **Open** once, or allow it under **System Settings → Privacy & Security**.
 

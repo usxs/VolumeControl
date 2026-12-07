@@ -40,19 +40,13 @@ VolumeControl 基于 [MonitorControl](https://github.com/MonitorControl/MonitorC
 
 ## 安装
 
-可以直接下载适用于 Apple Silicon 的构建版本：[dist/VolumeControl-1.0.0.zip](dist/VolumeControl-1.0.0.zip)。
+下载适用于 Apple Silicon 的磁盘映像：[dist/VolumeControl-1.0.0.dmg](dist/VolumeControl-1.0.0.dmg)。
 
-或者从源码构建：
-
-1. 运行：
-
-   ```sh
-   ./build-app.sh
-   ```
-
-2. 将 `dist/VolumeControl.app` 移动到 `/Applications`。
-
+1. 打开 DMG。
+2. 将 **VolumeControl** 拖到 **Applications**。
 3. 打开应用，菜单栏会出现音量图标。
+
+如果想自行构建，请参阅[从源码构建](#从源码构建)。
 
 如果 macOS 拦截了未公证的临时签名版本，请右键点击应用并选择“打开”，或在“系统设置 → 隐私与安全性”中允许运行。
 
