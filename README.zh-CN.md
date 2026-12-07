@@ -40,7 +40,7 @@ VolumeControl 基于 [MonitorControl](https://github.com/MonitorControl/MonitorC
 
 ## 安装
 
-下载适用于 Apple Silicon 的磁盘映像：[dist/VolumeControl-1.0.0.dmg](dist/VolumeControl-1.0.0.dmg)。
+从 [GitHub Releases](https://github.com/usxs/VolumeControl/releases/latest) 下载适用于 Apple Silicon 的磁盘映像。
 
 1. 打开 DMG。
 2. 将 **VolumeControl** 拖到 **Applications**。

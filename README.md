@@ -40,7 +40,7 @@ Built-in displays and most Apple displays do not expose volume over DDC, so they
 
 ## Install
 
-Download the prebuilt Apple Silicon disk image: [dist/VolumeControl-1.0.0.dmg](dist/VolumeControl-1.0.0.dmg).
+Download the prebuilt Apple Silicon disk image from [GitHub Releases](https://github.com/usxs/VolumeControl/releases/latest).
 
 1. Open the DMG.
 2. Drag **VolumeControl** into **Applications**.
