@@ -1,8 +1,8 @@
-### Carthage ###
-Carthage
-
-### macOS ###
 .DS_Store
 
-### Xcode ###
-xcuserdata/
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Build output
+dist/
