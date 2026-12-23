@@ -1,3 +1,7 @@
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 <p align="center">
   <img src="Support/AppIcon.png" width="120" alt="VolumeControl icon">
 </p>
